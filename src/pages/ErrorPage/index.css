@@ -1,0 +1,20 @@
+.error_container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.error_container h1{
+    font-size: 140px;
+}
+
+.error_container h2{
+    font-size: 81px;
+}
+
+.error_container img{
+    width: 50%;
+
+}
